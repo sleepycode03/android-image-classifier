@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:background="#A566FF"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    tools:layout_editor_absoluteX="0dp"
+    tools:layout_editor_absoluteY="0dp">
+
+    <LinearLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="#A566FF"
+        android:orientation="vertical"
+        tools:context=".MainActivity"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="#8c66ff"
+            tools:context=".MainActivity"
+            tools:layout_editor_absoluteX="0dp"
+            tools:layout_editor_absoluteY="0dp">
+
+            <TextView
+                android:id="@+id/title_text_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:height="50dp"
+                android:background="#8c66ff"
+                android:layout_weight="1"
+                android:fontFamily="@font/jalnanfont"
+                android:gravity="center|left"
+                android:text="분류할 폴더 리스트"
+                android:textColor="#FFFFFF"
+                android:textSize="25sp"
+                app:fontFamily="@font/jalnanfont" />
+
+            <Button
+                android:id="@+id/folder_menu"
+
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0"
+                android:layout_marginRight="10dp"
+
+                android:background="#8c66ff"
+                android:onClick="clickStartButton"
+                android:text="분류 시작"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="@drawable/title_shadow" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/folder_list"
+            android:layout_width="match_parent"
+            android:layout_height="130dp"
+            android:scrollbars="horizontal" />
+
+        <TextView
+            android:id="@+id/title_text_view2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:height="50dp"
+            android:background="#8c66ff"
+            android:fontFamily="@font/jalnanfont"
+            android:gravity="center|left"
+            android:text="기 능"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            app:fontFamily="@font/jalnanfont" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:background="@drawable/title_shadow" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:baselineAligned="false"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/angry_btn"
+
+                android:layout_width="128dp"
+                android:layout_height="42dp"
+                android:layout_marginRight="10dp"
+
+                android:background="@drawable/startbuttonshape"
+                android:onClick="clickStartButton"
+                android:text="분류 시작"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp" />
+
+            <Button
+                android:id="@+id/angry_btn2"
+
+                android:layout_width="128dp"
+                android:layout_height="42dp"
+                android:background="@drawable/endbuttonshape"
+                android:onClick="clickEndButton"
+                android:text="분류 종료"
+                android:textColor="#FFFFFF"
+                android:textSize="17sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center"
+            android:text="STATE: FILTER OFF"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/folderaddbutton"
+            android:clickable="true"
+            android:focusable="true"
+            android:onClick="clickAddFolder"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="폴더 추가"
+            android:textColor="@drawable/button_text_color_selector"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:background="@drawable/folderremovebutton"
+            android:clickable="true"
+            android:focusable="true"
+            android:onClick="clickRemoveFolder"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="폴더 제거"
+            android:textColor="@drawable/button_text_color_selector"
+            android:textSize="25sp" />
+
+    </LinearLayout>
+
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adView"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_weight="1"
+        app:adSize="BANNER"
+        app:adUnitId="ca-app-pub-6466035031474722/8015528456" />
+</LinearLayout>
+

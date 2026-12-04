@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">고독한 짤 분류기</string>
+    <string name="file_explorer">FileExplorer</string>
+    <string name="banner_ad_unit_id">banner_id</string>
+</resources>
