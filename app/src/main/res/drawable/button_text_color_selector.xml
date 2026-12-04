@@ -6,5 +6,5 @@
     <item android:state_pressed="true"
         android:color="@color/textButtonFocusColor" />
 
-    <item android:color="#FFFFFF" />
+    <item android:color="#1E293B" />
 </selector>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#6C4DF6</color>
-    <color name="colorPrimaryDark">#5B3FE0</color>
-    <color name="colorAccent">#38BDF8</color>
-    <color name="textButtonFocusColor">#E0E7FF</color>
+    <color name="colorPrimary">#5C6BC0</color>
+    <color name="colorPrimaryDark">#4E5BA6</color>
+    <color name="colorAccent">#4E7FE0</color>
+    <color name="textButtonFocusColor">#64748B</color>
 </resources>

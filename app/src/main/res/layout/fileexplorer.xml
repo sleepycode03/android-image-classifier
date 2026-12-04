@@ -9,7 +9,7 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="#6C4DF6"
+        android:background="#5C6BC0"
         android:orientation="vertical"
         android:paddingLeft="16dp"
         android:paddingTop="14dp"
@@ -44,7 +44,7 @@
                 android:paddingLeft="14dp"
                 android:paddingRight="14dp"
                 android:text="Root"
-                android:textColor="#FFFFFF"
+                android:textColor="#1E293B"
                 android:textSize="13sp"
                 android:textStyle="bold" />
 
@@ -59,7 +59,7 @@
                 android:paddingLeft="14dp"
                 android:paddingRight="14dp"
                 android:text="Up"
-                android:textColor="#FFFFFF"
+                android:textColor="#1E293B"
                 android:textSize="13sp"
                 android:textStyle="bold" />
 

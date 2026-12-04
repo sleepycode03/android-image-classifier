@@ -22,6 +22,8 @@
         android:gravity="center"
         android:maxHeight="35dp"
         android:text="폴더 네임 테스트"
-        android:textColor="#FFFFFF" />
+        android:textColor="#334155"
+        android:textSize="13sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
