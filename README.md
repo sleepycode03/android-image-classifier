@@ -14,6 +14,14 @@
 
 ---
 
+## 📸 실행 화면
+
+| 메인 · 필터 실행 화면 | 내장 파일 탐색기 (FileExplorer) |
+| :---: | :---: |
+| ![메인 · 필터 실행 화면](screenshots/main.png) | ![내장 파일 탐색기](screenshots/explorer.png) |
+
+---
+
 ## 📌 프로젝트 소개
 
 카카오톡 등에서 저장되는 이미지를 매번 갤러리에서 수동으로 정리해야 하는 불편을 줄이기 위해 제작한 **Android 네이티브 이미지 자동 분류 앱**입니다.
@@ -66,3 +74,5 @@ app/src/main/
     ├── folder_item.xml
     └── notibar_layout.xml             # 커스텀 상단 알림바 레이아웃
 ```
+
+- `screenshots/`: 메인 필터 화면(`main.png`) 및 내장 파일 탐색기(`explorer.png`) 실행 캡처
